@@ -1,5 +1,5 @@
 # Example requirements.txt for testing
 django
-urllib3==2.2.3
+urllib3==2.8.0
 pypdf==4.3.1
 requests==2.32.3
